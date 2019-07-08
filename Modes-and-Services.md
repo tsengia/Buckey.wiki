@@ -11,7 +11,7 @@ A chunk of code that runs every hour to check the user's email and tell them if 
 Code that provides the means of syncing data with the email server should be a service.  
 
 ## Assets and Configuration
-There are two top folders in Buckley's running directory, `assets` and `config`. There are two subfolders in each of those directories named `services` and `modes`. The subdirectories inside of those subdirectories store and configuration and asset files for each mode and service respectively.
+There are two top folders in Buckey's running directory, `assets` and `config`. There are two subfolders in each of those directories named `services` and `modes`. The subdirectories inside of those subdirectories store and configuration and asset files for each mode and service respectively.
 
 For example: 
 `/opt/buckey/config/modes/core/` Stores the configuration files for the `core` mode.  
