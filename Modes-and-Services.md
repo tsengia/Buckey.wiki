@@ -1,5 +1,5 @@
 # Modes vs. Services
-Services are larger chunks of code that provide a method of getting input or providing output for Bucket.  
+Services are larger chunks of code that provide a method of getting input or providing output for Buckey.  
 
 Modes are smaller pieces of code that give the user commands to interact with Buckey.   
 
